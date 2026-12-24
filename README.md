@@ -18,12 +18,6 @@
 
 <br><br>
 
-## 🔥 GitHub Streak & Stats
-
-<img src="https://streak-stats.demolab.com/?user=Gouthamjoshi01&theme=dark&hide_border=true&background=1a1a2eff&stroke=00ff9f&ring=00ff9f&fire=00ff9f&currStreakLabel=00ff9f" width="49%" />
-
-<br><br>
-
 ## 🛠️ Tech Stack
 ![Bash Script](https://img.shields.io/badge/Bash_Script-121011?style=for-the-badge&logo=gnu-bash&logoColor=white)
 ![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
