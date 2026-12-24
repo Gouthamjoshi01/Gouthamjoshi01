@@ -31,6 +31,20 @@
 
 <br>
 
+## 🛡️ Featured Security Projects
+
+| Project | Focus | Stack |
+|---|---|---|
+| [soar-ioc-triage-pipeline](https://github.com/Gouthamjoshi01/soar-ioc-triage-pipeline) | Automated `.eml` & webhook IOC enrichment and TheHive case creation | FastAPI, n8n, VirusTotal, AbuseIPDB, TheHive |
+| [shadow-wall-ai](https://github.com/Gouthamjoshi01/shadow-wall-ai) | AI-augmented WAF blocking OWASP Top 10 & LLM prompt injection/jailbreaks | FastAPI, WebSockets, OpenAI |
+| [Gillnet-ai](https://github.com/Gouthamjoshi01/Gillnet-ai) | Real-time phishing triage blending ML heuristics with DNS/WHOIS/SSL telemetry | Python, Flask, Scikit-Learn |
+| [ORASI](https://github.com/Gouthamjoshi01/ORASI) | Network reconnaissance wrapper with passive CVE mapping | Python, Nmap |
+| [Guardian-Headers](https://github.com/Gouthamjoshi01/Guardian-Headers) | HTTP security header scanner with CLI & GUI support | Python, Requests |
+| [wazuh-endpoint-monitoring](https://github.com/Gouthamjoshi01/wazuh-endpoint-monitoring) | Wazuh SIEM deployment & SSH brute-force detection walkthrough | Wazuh, MITRE ATT&CK, Hydra |
+| [etherhiding-clickfix-case-study](https://github.com/Gouthamjoshi01/etherhiding-clickfix-case-study) | Incident analysis of an EtherHiding + ClickFix site compromise | Malware Analysis, Threat Intel |
+
+<br>
+
 <!-- Random cybersecurity quote, refreshes on page load -->
 <img src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=dark" />
 
